@@ -22,7 +22,7 @@ Aviao.prototype = {
     desenhar: function(){
         if (!this.ativo) return
         var ctx = this.context
-        if (this.direcao == -1){
+        if (this.direcao == 1){
             // espelha a imagem pra ele "olhar" pra esquerda
             ctx.save()
             ctx.translate(this.x + 100, this.y)
